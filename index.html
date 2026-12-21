@@ -1,58 +1,72 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Vuelos a Madrid</title>
 <style>
-:root{--jade:#00795f;--jade-d:#00503f;--vino:#7b1e3a;--cafe:#5a3d2b;--crema:#f6f0e6;--carta:#fffdf8;--texto:#2e2118;--suave:#7d6a5b;--linea:#e6dac8}
-@media(prefers-color-scheme:dark){:root{--crema:#17110d;--carta:#241a14;--texto:#f3eadd;--suave:#b9a593;--linea:#3d2e23;--cafe:#d9b99b;--vino:#a93456}}
-*{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--texto);font:15px/1.45 -apple-system,system-ui,sans-serif}
-header{background:linear-gradient(120deg,var(--jade-d),var(--jade) 55%,#5a3d2b);color:#fff;padding:28px 16px 64px}
-.w{max-width:960px;margin:auto}h1{margin:0;font:700 34px/1.1 Georgia,serif}header p{margin:6px 0 0;opacity:.85}
-main{max-width:960px;margin:-44px auto 40px;padding:0 16px}
-.cartas{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.carta,section{background:var(--carta);border:1px solid var(--linea);border-radius:16px;box-shadow:0 8px 24px #3a241522}
-.carta{padding:16px;border-top:5px solid var(--vino);text-decoration:none;color:inherit;display:block}
-.carta b{display:block;font:700 34px Georgia,serif;color:var(--vino)}small,.nota{color:var(--suave)}
-section{margin-top:16px;padding:16px}h2{margin:0 0 10px;font:700 20px Georgia,serif;color:var(--cafe)}
-button,select,input{font:inherit;border-radius:10px;padding:9px 14px;border:1px solid var(--linea);background:var(--carta);color:var(--texto)}
-button{background:var(--vino);color:#fff;border:0;font-weight:600;cursor:pointer}button.j{background:var(--jade)}button:disabled{opacity:.55;cursor:wait}
-.fila{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tabs button{background:transparent;color:var(--suave);border:1px solid var(--linea)}.tabs button.on{background:var(--jade);color:#fff;border-color:var(--jade)}
-.t{overflow-x:auto;margin-top:10px}table{border-collapse:collapse;width:100%}th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--suave)}
-th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--linea);white-space:nowrap}
-a.p{background:var(--jade);color:#fff;border-radius:999px;padding:3px 11px;text-decoration:none;font-weight:600}a{color:var(--jade)}
-.min{background:#00795f1c}.visa{color:var(--vino);font-weight:600}
-header button{box-shadow:0 0 0 1px #ffffff80}
+:root{--fondo:#f5f5f7;--carta:#fff;--texto:#1d1d1f;--gris:#6e6e73;--linea:#00000014;--jade:#00745a;--vino:#7b1e3a;--cafe:#6b4a36;--nav:#f5f5f7cc;--seg:#e8e8ed}
+@media(prefers-color-scheme:dark){:root{--fondo:#000;--carta:#1c1c1e;--texto:#f5f5f7;--gris:#98989d;--linea:#ffffff1f;--jade:#3ecfa8;--vino:#e0708f;--cafe:#c9a286;--nav:#000c;--seg:#2c2c2e}}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.45 -apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+nav{position:sticky;top:0;z-index:2;background:var(--nav);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--linea)}
+nav div{max-width:880px;margin:auto;padding:10px 20px;display:flex;gap:8px;align-items:center;justify-content:flex-end}nav strong{margin-right:auto;font-size:17px}
+button,select,input{font:inherit;color:var(--texto)}button{border:0;border-radius:980px;padding:7px 16px;background:#00745a;color:#fff;font-size:14px;cursor:pointer}button.sec{background:var(--seg);color:var(--texto)}button:disabled{opacity:.5}
+header,main{max-width:880px;margin:auto;padding:0 20px}header{text-align:center;padding-top:52px;padding-bottom:32px}
+h1{margin:0;font-size:clamp(40px,8vw,64px);line-height:1.05;letter-spacing:-.035em;font-weight:700}h1 span{background:linear-gradient(90deg,#00745a,#8a5a3c,#7b1e3a);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:12px 0 0;color:var(--gris);font-size:19px}#estado{font-size:13px}
+h2{font-size:28px;letter-spacing:-.022em;margin:48px 4px 14px}
+.cartas{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}@media(max-width:600px){.cartas{grid-template-columns:1fr}}
+.carta{background:var(--carta);border-radius:22px;padding:22px 24px;text-decoration:none;color:inherit;display:block}a.carta{transition:transform .2s}a.carta:hover{transform:scale(1.015)}
+.carta small{display:block;color:var(--vino);font-weight:600;font-size:13px}.carta b{display:block;font-size:48px;line-height:1.15;letter-spacing:-.03em}.carta div{color:var(--gris);font-size:15px}.carta .est{display:block;color:var(--jade);font-size:15px;font-weight:600}
+.grupo{background:var(--carta);border-radius:22px;overflow:hidden}.grupo:empty{display:none}
+.vuelo{display:flex;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid var(--linea);color:inherit;text-decoration:none}.vuelo:last-child{border:0}.vuelo:hover{background:#80808012}
+.nombre{font-weight:600}.detalle{font-size:14px;color:var(--gris)}.visa{color:var(--vino)}.chip{margin-left:8px;font-size:11px;font-weight:600;background:#00745a;color:#fff;border-radius:980px;padding:2px 9px;vertical-align:2px}
+.precio{text-align:right;white-space:nowrap}.precio b{display:block;font-size:22px;letter-spacing:-.02em}.precio small{color:var(--gris);font-size:12px}
+.barra{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}select,input{background:var(--carta);border:1px solid var(--linea);border-radius:12px;padding:8px 14px;font-size:16px}
+.tabs{display:inline-flex;background:var(--seg);border-radius:12px;padding:3px;margin-bottom:12px}.tabs button{background:none;color:var(--texto);border-radius:9px}.tabs button.on{background:var(--carta);box-shadow:0 1px 4px #0002;font-weight:600}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:13px 20px;border-bottom:1px solid var(--linea)}tr:last-child td{border:0}th{color:var(--gris);font-size:13px;font-weight:500}
+a{color:var(--jade);text-decoration:none}.est{display:block;font-size:12px;color:var(--gris)}
+details{margin:40px 4px;color:var(--gris);font-size:13px}.nota{color:var(--gris);font-size:14px;margin:4px}
+@media(max-width:600px){th,td{padding:12px}}
+nav strong,a.carta b{color:var(--vino)}#buscar,.chip{background:#7b1e3a}.tabs button.on{color:var(--vino)}
 </style>
-<header><div class="w"><h1>Vuelos a Madrid ✈️</h1><p>Solo ida · 1 adulto · USD</p><p id="estado">Cargando…</p>
-<p class="fila"><button id="recargar">↻ Refrescar</button><button id="todo" class="j" hidden>Buscar todo de nuevo (5 min)</button></p></div></header>
+<nav><div><strong>Madrid 2027</strong><button id="todo" hidden>Buscar todo de nuevo (5 min)</button><button id="recargar" class="sec">↻ Refrescar</button></div></nav>
+<header><h1>Próxima parada,<br><span>Madrid.</span></h1><p>Solo ida · 1 adulto · USD</p><p id="estado">Cargando…</p></header>
 <main>
 <div class="cartas" id="cartas"></div>
-<section><h2>Buscar un día</h2><div class="fila">
-<select id="origen"><option value="SDQ">Santo Domingo</option><option value="PUJ">Punta Cana</option></select>
-<input type="date" id="fecha" value="2027-02-26"><button id="buscar">Buscar</button></div>
-<p class="nota" id="aviso"></p><div class="t"><table id="uno"></table></div></section>
-<section><h2>Ella · 26 feb a 1 mar</h2><div class="fila tabs" id="filtro"><button class="on" data-o="">Todos</button><button data-o="SDQ">Santo Domingo</button><button data-o="PUJ">Punta Cana</button></div><div class="t"><table id="ella"></table></div></section>
-<section><h2>Yo · mayo, lo más barato por día</h2><div class="t"><table id="mayo"></table></div></section>
-<section><h2>Historial (mejor precio)</h2><div class="t"><table id="hist"></table></div></section>
-<p class="nota">Precios de Google Flights <b>sin maleta documentada</b>. La búsqueda automática puede omitir vuelos o mostrar un precio más alto: confirma en Google Flights antes de comprar. Referencia del 20-dic-2026: Iberia directo SDQ, 26 feb, $624 sin maleta y $695 con maleta.</p>
+<h2>Buscar un día</h2><div class="barra"><select id="origen"><option value="SDQ">Santo Domingo</option><option value="PUJ">Punta Cana</option></select><input type="date" id="fecha" value="2027-02-26"><button id="buscar">Buscar</button></div>
+<p class="nota" id="aviso"></p><div class="grupo" id="uno"></div>
+<h2>Ella · 26 feb a 1 mar</h2><div class="tabs" id="filtro"><button class="on" data-o="">Todos</button><button data-o="SDQ">Santo Domingo</button><button data-o="PUJ">Punta Cana</button></div><div class="grupo" id="ella"></div>
+<h2>Yo · mayo</h2><div class="grupo t"><table id="mayo"></table></div>
+<h2>Historial</h2><div class="grupo t"><table id="hist"></table></div>
+<details><summary>Sobre los precios y las maletas</summary><p>Precios de Google Flights <b>sin maleta documentada</b>. La búsqueda automática puede omitir vuelos o mostrar un precio más alto: confirma en Google Flights antes de comprar. <br><b>Con maleta (est.)</b> suma 1 maleta de 23 kg a la tarifa básica: Iberia +$71, World2Fly +$107, Iberojet +$100, Avianca desde +$60 (su carry-on está por confirmar). Otras aerolíneas: no confirmado. El costo real cambia según ruta, fecha y momento de compra.<br>Referencia del 20-dic-2026: Iberia directo SDQ, 26 feb, $624 sin maleta y $695 con maleta.</p></details>
 </main>
 <script>
 const $=id=>document.getElementById(id), usd=v=>v==null?'—':'$'+v;
 let datos=null, local=false, filtro='';
+// Costo de 1 maleta de 23 kg sobre la tarifa más básica. Revisado el 20-dic-2026. Son estimados.
+const MALETA={
+'Iberia':{usd:71,nota:'diferencia Basic a Optimal vista en Google Flights, SDQ 26 feb'},
+'World 2 Fly':{usd:107,nota:'€100 publicado por World2Fly en X en 2025, a 1,0704'},
+'Iberojet':{usd:100,nota:'$100 online visto para la ruta de Costa Rica'},
+'Avianca':{usd:60,desde:true,nota:'mínimo internacional publicado; carry-on por confirmar'}};
+const total=x=>MALETA[x.aerolinea]?x.precio+MALETA[x.aerolinea].usd:null;
+function conMaleta(x){const m=MALETA[x.aerolinea];if(!m)return 'no confirmado';const s=el('span',(m.desde?'desde ':'≈ ')+usd(total(x)));s.title=m.nota;return s}
 const dia=f=>new Date(f+'T12:00').toLocaleDateString('es-DO',{weekday:'short',day:'numeric',month:'short'});
 const google=(o,f)=>`https://www.google.com/travel/flights?q=one%20way%20flights%20from%20${o}%20to%20MAD%20on%20${f}%20for%201%20adult&curr=USD&hl=es`;
 function el(tag,texto,clase){const e=document.createElement(tag);if(texto!=null)e.textContent=texto;if(clase)e.className=clase;return e}
 function enlace(url,texto,clase){const a=el('a',texto,clase);if(url.startsWith('https://'))a.href=url;a.target='_blank';a.rel='noopener';return a}
 function tabla(id,cab,filas,clases=[]){const t=$(id);t.textContent='';[cab,...filas].forEach((f,i)=>{const tr=t.insertRow();if(i&&clases[i-1])tr.className=clases[i-1];f.forEach(c=>{const td=el(i?'td':'th');c instanceof Node?td.append(c):td.textContent=c;tr.append(td)})})}
-function vuelos(id,lista){const min=Math.min(...lista.map(x=>x.precio));
-tabla(id,['Precio','Fecha','Desde','Aerolínea','Sale → Llega','Escalas'],lista.map(x=>[enlace(x.enlace,usd(x.precio),'p'),dia(x.fecha),x.origen,x.aerolinea,`${x.sale} → ${x.llega}`,x.visa?el('span',x.escalas+' · requiere visa','visa'):x.escalas]),lista.map(x=>x.precio===min?'min':''))}
-function carta(titulo,x){const c=x?enlace(x.enlace,null,'carta'):el('div',null,'carta');c.append(el('small',titulo),el('b',x?usd(x.precio):'—'),el('div',x?`${x.aerolinea} · ${dia(x.fecha)} · ${x.origen}`:'Sin datos'));return c}
+function vuelos(id,lista){const t=$(id);t.textContent='';const min=Math.min(...lista.map(x=>x.precio));
+lista.forEach(x=>{const a=enlace(x.enlace,null,'vuelo'),izq=el('div'),der=el('div',null,'precio');
+const n=el('div',x.aerolinea,'nombre');if(x.precio===min)n.append(el('span','Más barato','chip'));
+izq.append(n,el('div',`${dia(x.fecha)} · ${x.origen} · ${x.sale} → ${x.llega}`,'detalle'),x.visa?el('div',`Escala ${x.escalas} · requiere visa`,'detalle visa'):el('div',x.escalas==='Directo'?'Directo':`Escala en ${x.escalas}`,'detalle'));
+const m=MALETA[x.aerolinea];der.append(el('b',usd(x.precio)),el('small',m?`con maleta ${m.desde?'desde ':'≈ '}${usd(total(x))}`:'maleta no confirmada'));a.append(izq,der);t.append(a)})}
+function carta(titulo,x){const c=x?enlace(x.enlace,null,'carta'):el('div',null,'carta');c.append(el('small',titulo),el('b',x?usd(x.precio):'—'),el('div',x?`${x.aerolinea} · ${dia(x.fecha)} · ${x.origen}`:'Sin datos'));if(x){const m=MALETA[x.aerolinea];c.append(el('span',m?`Con maleta (est.): ${m.desde?'desde ':''}${usd(total(x))}`:'Maleta: no confirmado','est'))}return c}
 const barato=xs=>xs.filter(x=>x&&!x.visa).sort((a,b)=>a.precio-b.precio)[0];
 function pintarElla(){vuelos('ella',datos.ella.filter(x=>!filtro||x.origen===filtro).sort((a,b)=>a.precio-b.precio))}
 async function cargar(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;datos=await r.json()}catch{$('estado').textContent='No se pudieron cargar los datos.';return}
 $('estado').textContent=`Actualizado: ${datos.actualizado} (hora RD)`;
 const may=o=>barato(Object.values(datos.mayo).map(d=>d[o]));
-$('cartas').replaceChildren(carta('Ella · mejor sin visa',barato(datos.ella)),carta('Yo desde Santo Domingo',may('SDQ')),carta('Yo desde Punta Cana',may('PUJ')));
+$('cartas').replaceChildren(carta('Ella · mejor sin visa',barato(datos.ella)),carta('Ella · mejor con maleta y carry-on (est.)',datos.ella.filter(x=>!x.visa&&MALETA[x.aerolinea]&&!MALETA[x.aerolinea].desde).sort((a,b)=>total(a)-total(b))[0]),carta('Yo desde Santo Domingo',may('SDQ')),carta('Yo desde Punta Cana',may('PUJ')));
 pintarElla();
-const c=x=>x?enlace(x.enlace,`${usd(x.precio)} · ${x.aerolinea}`):'—';
+const c=x=>{if(!x)return '—';const s=el('span');s.append(enlace(x.enlace,`${usd(x.precio)} · ${x.aerolinea}`),el('span',MALETA[x.aerolinea]?`con maleta ${MALETA[x.aerolinea].desde?'desde ':'≈ '}${usd(total(x))}`:'maleta no confirmada','est'));return s};
 tabla('mayo',['Día','Santo Domingo','Punta Cana'],Object.keys(datos.mayo).sort().map(f=>[dia(f),c(datos.mayo[f].SDQ),c(datos.mayo[f].PUJ)]));
 tabla('hist',['Revisado','Ella','Yo SDQ','Yo PUJ'],datos.historial.slice().reverse().map(h=>[h.fecha,usd(h.ella),usd(h.SDQ),usd(h.PUJ)]))}
 async function buscar(){const o=$('origen').value,f=$('fecha').value,b=$('buscar');if(!f)return;$('uno').textContent='';
