@@ -1,19 +1,73 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Vuelos a Madrid</title>
-<style>:root{color-scheme:light dark}body{font:15px system-ui,sans-serif;max-width:900px;margin:auto;padding:16px}div{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #8884;white-space:nowrap}</style>
-<h1>Vuelos a Madrid (solo ida, 1 adulto)</h1><p id="estado">Cargando…</p>
-<p>Precios de Google Flights en USD. <b>No incluyen maleta documentada.</b> Referencia vista el 20-dic-2026: Iberia directo SDQ, 26 feb, $624 sin maleta y $695 con maleta.</p>
-<h2>Ella: 26 feb a 1 mar</h2><div><table id="ella"></table></div>
-<h2>Yo: mayo, más barato por día</h2><div><table id="mayo"></table></div>
-<h2>Historial (mejor precio)</h2><div><table id="hist"></table></div>
+<style>
+:root{--jade:#00795f;--jade-d:#00503f;--vino:#7b1e3a;--cafe:#5a3d2b;--crema:#f6f0e6;--carta:#fffdf8;--texto:#2e2118;--suave:#7d6a5b;--linea:#e6dac8}
+@media(prefers-color-scheme:dark){:root{--crema:#17110d;--carta:#241a14;--texto:#f3eadd;--suave:#b9a593;--linea:#3d2e23;--cafe:#d9b99b;--vino:#a93456}}
+*{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--texto);font:15px/1.45 -apple-system,system-ui,sans-serif}
+header{background:linear-gradient(120deg,var(--jade-d),var(--jade) 55%,#5a3d2b);color:#fff;padding:28px 16px 64px}
+.w{max-width:960px;margin:auto}h1{margin:0;font:700 34px/1.1 Georgia,serif}header p{margin:6px 0 0;opacity:.85}
+main{max-width:960px;margin:-44px auto 40px;padding:0 16px}
+.cartas{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.carta,section{background:var(--carta);border:1px solid var(--linea);border-radius:16px;box-shadow:0 8px 24px #3a241522}
+.carta{padding:16px;border-top:5px solid var(--vino);text-decoration:none;color:inherit;display:block}
+.carta b{display:block;font:700 34px Georgia,serif;color:var(--vino)}small,.nota{color:var(--suave)}
+section{margin-top:16px;padding:16px}h2{margin:0 0 10px;font:700 20px Georgia,serif;color:var(--cafe)}
+button,select,input{font:inherit;border-radius:10px;padding:9px 14px;border:1px solid var(--linea);background:var(--carta);color:var(--texto)}
+button{background:var(--vino);color:#fff;border:0;font-weight:600;cursor:pointer}button.j{background:var(--jade)}button:disabled{opacity:.55;cursor:wait}
+.fila{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tabs button{background:transparent;color:var(--suave);border:1px solid var(--linea)}.tabs button.on{background:var(--jade);color:#fff;border-color:var(--jade)}
+.t{overflow-x:auto;margin-top:10px}table{border-collapse:collapse;width:100%}th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--suave)}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--linea);white-space:nowrap}
+a.p{background:var(--jade);color:#fff;border-radius:999px;padding:3px 11px;text-decoration:none;font-weight:600}a{color:var(--jade)}
+.min{background:#00795f1c}.visa{color:var(--vino);font-weight:600}
+header button{box-shadow:0 0 0 1px #ffffff80}
+</style>
+<header><div class="w"><h1>Vuelos a Madrid ✈️</h1><p>Solo ida · 1 adulto · USD</p><p id="estado">Cargando…</p>
+<p class="fila"><button id="recargar">↻ Refrescar</button><button id="todo" class="j" hidden>Buscar todo de nuevo (5 min)</button></p></div></header>
+<main>
+<div class="cartas" id="cartas"></div>
+<section><h2>Buscar un día</h2><div class="fila">
+<select id="origen"><option value="SDQ">Santo Domingo</option><option value="PUJ">Punta Cana</option></select>
+<input type="date" id="fecha" value="2027-02-26"><button id="buscar">Buscar</button></div>
+<p class="nota" id="aviso"></p><div class="t"><table id="uno"></table></div></section>
+<section><h2>Ella · 26 feb a 1 mar</h2><div class="fila tabs" id="filtro"><button class="on" data-o="">Todos</button><button data-o="SDQ">Santo Domingo</button><button data-o="PUJ">Punta Cana</button></div><div class="t"><table id="ella"></table></div></section>
+<section><h2>Yo · mayo, lo más barato por día</h2><div class="t"><table id="mayo"></table></div></section>
+<section><h2>Historial (mejor precio)</h2><div class="t"><table id="hist"></table></div></section>
+<p class="nota">Precios de Google Flights <b>sin maleta documentada</b>. La búsqueda automática puede omitir vuelos o mostrar un precio más alto: confirma en Google Flights antes de comprar. Referencia del 20-dic-2026: Iberia directo SDQ, 26 feb, $624 sin maleta y $695 con maleta.</p>
+</main>
 <script>
 const $=id=>document.getElementById(id), usd=v=>v==null?'—':'$'+v;
-function tabla(id,cab,filas){const t=$(id);t.textContent='';[cab,...filas].forEach((f,i)=>{const tr=t.insertRow();f.forEach(c=>{const td=document.createElement(i?'td':'th');if(c&&c.url){const a=document.createElement('a');a.href=c.url;a.textContent=c.texto;a.target='_blank';a.rel='noopener';td.append(a)}else td.textContent=c;tr.append(td)})})}
-fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-$('estado').textContent=`Actualizado: ${d.actualizado} (hora RD). Consultas sin respuesta: ${d.fallos} de ${d.total}.`;
-tabla('ella',['Fecha','Desde','Aerolínea','Sale','Llega','Escalas','Precio','Visto'],d.ella.slice().sort((a,b)=>a.precio-b.precio).map(x=>[x.fecha,x.origen,x.aerolinea,x.sale,x.llega,x.escalas+(x.visa?' (requiere visa)':''),{url:x.enlace,texto:usd(x.precio)},x.visto]));
-const c=x=>x?{url:x.enlace,texto:`${usd(x.precio)} ${x.aerolinea}`}:'—';
-tabla('mayo',['Día','Santo Domingo','Punta Cana'],Object.keys(d.mayo).sort().map(f=>[f,c(d.mayo[f].SDQ),c(d.mayo[f].PUJ)]));
-tabla('hist',['Revisado','Ella','Yo SDQ','Yo PUJ'],d.historial.slice().reverse().map(h=>[h.fecha,usd(h.ella),usd(h.SDQ),usd(h.PUJ)]));
-}).catch(()=>$('estado').textContent='Todavía no hay datos. Espera la primera corrida.');
+let datos=null, local=false, filtro='';
+const dia=f=>new Date(f+'T12:00').toLocaleDateString('es-DO',{weekday:'short',day:'numeric',month:'short'});
+const google=(o,f)=>`https://www.google.com/travel/flights?q=one%20way%20flights%20from%20${o}%20to%20MAD%20on%20${f}%20for%201%20adult&curr=USD&hl=es`;
+function el(tag,texto,clase){const e=document.createElement(tag);if(texto!=null)e.textContent=texto;if(clase)e.className=clase;return e}
+function enlace(url,texto,clase){const a=el('a',texto,clase);if(url.startsWith('https://'))a.href=url;a.target='_blank';a.rel='noopener';return a}
+function tabla(id,cab,filas,clases=[]){const t=$(id);t.textContent='';[cab,...filas].forEach((f,i)=>{const tr=t.insertRow();if(i&&clases[i-1])tr.className=clases[i-1];f.forEach(c=>{const td=el(i?'td':'th');c instanceof Node?td.append(c):td.textContent=c;tr.append(td)})})}
+function vuelos(id,lista){const min=Math.min(...lista.map(x=>x.precio));
+tabla(id,['Precio','Fecha','Desde','Aerolínea','Sale → Llega','Escalas'],lista.map(x=>[enlace(x.enlace,usd(x.precio),'p'),dia(x.fecha),x.origen,x.aerolinea,`${x.sale} → ${x.llega}`,x.visa?el('span',x.escalas+' · requiere visa','visa'):x.escalas]),lista.map(x=>x.precio===min?'min':''))}
+function carta(titulo,x){const c=x?enlace(x.enlace,null,'carta'):el('div',null,'carta');c.append(el('small',titulo),el('b',x?usd(x.precio):'—'),el('div',x?`${x.aerolinea} · ${dia(x.fecha)} · ${x.origen}`:'Sin datos'));return c}
+const barato=xs=>xs.filter(x=>x&&!x.visa).sort((a,b)=>a.precio-b.precio)[0];
+function pintarElla(){vuelos('ella',datos.ella.filter(x=>!filtro||x.origen===filtro).sort((a,b)=>a.precio-b.precio))}
+async function cargar(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;datos=await r.json()}catch{$('estado').textContent='No se pudieron cargar los datos.';return}
+$('estado').textContent=`Actualizado: ${datos.actualizado} (hora RD)`;
+const may=o=>barato(Object.values(datos.mayo).map(d=>d[o]));
+$('cartas').replaceChildren(carta('Ella · mejor sin visa',barato(datos.ella)),carta('Yo desde Santo Domingo',may('SDQ')),carta('Yo desde Punta Cana',may('PUJ')));
+pintarElla();
+const c=x=>x?enlace(x.enlace,`${usd(x.precio)} · ${x.aerolinea}`):'—';
+tabla('mayo',['Día','Santo Domingo','Punta Cana'],Object.keys(datos.mayo).sort().map(f=>[dia(f),c(datos.mayo[f].SDQ),c(datos.mayo[f].PUJ)]));
+tabla('hist',['Revisado','Ella','Yo SDQ','Yo PUJ'],datos.historial.slice().reverse().map(h=>[h.fecha,usd(h.ella),usd(h.SDQ),usd(h.PUJ)]))}
+async function buscar(){const o=$('origen').value,f=$('fecha').value,b=$('buscar');if(!f)return;$('uno').textContent='';
+if(local){b.disabled=true;$('aviso').textContent='Buscando en Google Flights…';
+try{const r=await fetch(`api/buscar?origen=${o}&fecha=${f}`,{headers:{'X-Vuelos':'1'}}),j=await r.json();
+if(j.error)$('aviso').textContent=j.error;else if(j.vuelos.length){$('aviso').textContent='Resultados en vivo.';vuelos('uno',j.vuelos)}else $('aviso').textContent='Sin resultados. Prueba otra vez.'}
+catch{$('aviso').textContent='No respondió. Revisa que la Terminal siga abierta.'}b.disabled=false;return}
+const guardados=!datos?[]:datos.ella.filter(x=>x.origen===o&&x.fecha===f).concat(datos.mayo[f]?.[o]??[]);
+$('aviso').replaceChildren(guardados.length?'Precios guardados de la última revisión. ':'Ese día no está en la revisión diaria. ',enlace(google(o,f),'Ver en vivo en Google Flights ↗'));
+if(guardados.length)vuelos('uno',guardados)}
+$('buscar').onclick=buscar;
+$('filtro').onclick=e=>{if(!e.target.dataset||e.target.dataset.o===undefined||!datos)return;filtro=e.target.dataset.o;[...$('filtro').children].forEach(b=>b.classList.toggle('on',b===e.target));pintarElla()};
+$('recargar').onclick=async()=>{const b=$('recargar');b.disabled=true;b.textContent='Cargando…';await cargar();b.textContent='↻ Refrescar';b.disabled=false};
+async function seguir(){const e=await(await fetch('api/estado')).json();$('todo').disabled=e.corriendo;$('todo').textContent=e.corriendo?'Buscando… (varios minutos)':'Buscar todo de nuevo (5 min)';
+if(e.corriendo)setTimeout(seguir,5000);else if(e.mensaje){await cargar();$('estado').textContent+=' · '+e.mensaje}}
+$('todo').onclick=async()=>{await fetch('api/actualizar',{method:'POST',headers:{'X-Vuelos':'1'}});seguir()};
+(async()=>{await cargar();try{const r=await fetch('api/estado');local=r.ok&&(await r.json()).local}catch{}if(local){$('todo').hidden=false;seguir()}})();
 </script></html>
