@@ -1,4 +1,4 @@
-import json, sys, time, datetime as dt
+import json, sys, time, threading, datetime as dt
 from zoneinfo import ZoneInfo
 from fast_flights import FlightQuery, Passengers, create_query, get_flights
 
@@ -7,14 +7,34 @@ MAYO = [f"2027-05-{d:02d}" for d in range(1, 32)]
 ORIGENES = ["SDQ", "PUJ"]
 VISA = set("MIA FLL MCO JFK EWR BOS IAD DCA ORD ATL CLT PHL IAH DFW SJU LAX YUL YYZ".split())
 
+def con_limite(q, segundos=45):
+    caja = {}
+    def tarea():
+        try:
+            caja["ok"] = list(get_flights(q))
+        except Exception as e:
+            caja["error"] = e
+    hilo = threading.Thread(target=tarea, daemon=True)
+    hilo.start()
+    hilo.join(segundos)
+    if "error" in caja:
+        raise caja["error"]
+    if "ok" not in caja:
+        raise TimeoutError("sin respuesta en %s s" % segundos)
+    return caja["ok"]
+
+seguidos = 0
+
 def buscar(origen, fecha):
+    global seguidos
+    print("Consultando", origen, fecha, flush=True)
     q = create_query(flights=[FlightQuery(date=fecha, from_airport=origen, to_airport="MAD")],
                      passengers=Passengers(adults=1), language="en-US", currency="USD")
     enlace = f"https://www.google.com/travel/flights?q=one%20way%20flights%20from%20{origen}%20to%20MAD%20on%20{fecha}%20for%201%20adult&curr=USD&hl=es"
-    for intento in range(3):
+    for intento in range(2):
         try:
             res = []
-            for f in get_flights(q):
+            for f in con_limite(q):
                 if not f.price or not f.flights:
                     continue
                 escalas = [t.to_airport.code for t in f.flights[:-1]]
@@ -24,11 +44,16 @@ def buscar(origen, fecha):
                             "llega": "%02d:%02d" % (m[0] or 0, (list(m) + [0])[1] or 0),
                             "escalas": ", ".join(escalas) or "Directo",
                             "visa": bool(VISA & set(escalas)), "precio": f.price, "enlace": enlace})
+            print("  resultados:", len(res), flush=True)
             if res:
+                seguidos = 0
                 return sorted(res, key=lambda r: r["precio"])
         except Exception as e:
-            print(origen, fecha, type(e).__name__, str(e)[:150])
-        time.sleep(5 * (intento + 1))
+            print(origen, fecha, type(e).__name__, str(e)[:150], flush=True)
+        time.sleep(5)
+    seguidos += 1
+    if seguidos >= 5:
+        sys.exit("5 consultas seguidas sin resultados (posible bloqueo). Detenido.")
     return []
 
 def main():
