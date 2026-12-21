@@ -5,6 +5,7 @@ from fast_flights import FlightQuery, Passengers, create_query, get_flights
 ELLA = ["2027-02-26", "2027-02-27", "2027-02-28", "2027-03-01"]
 MAYO = [f"2027-05-{d:02d}" for d in range(1, 32)]
 ORIGENES = ["SDQ", "PUJ"]
+VUELTA = "2027-07-31"
 VISA = set("MIA FLL MCO JFK EWR BOS IAD DCA ORD ATL CLT PHL IAH DFW SJU LAX YUL YYZ".split())
 
 def con_limite(q, segundos=45):
@@ -25,12 +26,18 @@ def con_limite(q, segundos=45):
 
 seguidos = 0
 
-def buscar(origen, fecha):
+def buscar(origen, fecha, vuelta=None, destino="MAD"):
     global seguidos
-    print("Consultando", origen, fecha, flush=True)
-    q = create_query(flights=[FlightQuery(date=fecha, from_airport=origen, to_airport="MAD")],
+    print("Consultando", origen, destino, fecha, "regreso " + vuelta if vuelta else "", flush=True)
+    tramos = [FlightQuery(date=fecha, from_airport=origen, to_airport=destino)]
+    if vuelta:
+        tramos.append(FlightQuery(date=vuelta, from_airport=destino, to_airport=origen))
+    q = create_query(flights=tramos, trip="round-trip" if vuelta else "one-way",
                      passengers=Passengers(adults=1), language="en-US", currency="USD")
     enlace = f"https://www.google.com/travel/flights?q=one%20way%20flights%20from%20{origen}%20to%20MAD%20on%20{fecha}%20for%201%20adult&curr=USD&hl=es"
+    if vuelta or destino != "MAD":
+        extra = f"%20through%20{vuelta}" if vuelta else ""
+        enlace = f"https://www.google.com/travel/flights?q=flights%20from%20{origen}%20to%20{destino}%20on%20{fecha}{extra}%20for%201%20adult&curr=USD&hl=es"
     for intento in range(2):
         try:
             res = []
@@ -80,8 +87,38 @@ def main():
     mejor = lambda xs: min((x["precio"] for x in xs if x.get("visto") == ahora and not x["visa"]), default=None)
     datos["historial"].append({"fecha": ahora, "ella": mejor(ella),
         **{o: mejor([d[o] for d in datos["mayo"].values() if o in d]) for o in ORIGENES}})
+    guardar(datos)
+    print(f"OK solo ida: {total - fallos}/{total} consultas", flush=True)
+    try:
+        ida_y_vuelta(datos, ahora)
+    except SystemExit as e:
+        print("Ida y vuelta incompleta:", e)
+    guardar(datos)
+
+def guardar(datos):
     json.dump(datos, open("data.json", "w"), ensure_ascii=False, indent=1)
-    print(f"OK: {total - fallos}/{total} consultas")
+
+def mejor_de(lista, ahora):
+    sin_visa = [x for x in lista if not x["visa"]]
+    return dict(sin_visa[0], visto=ahora) if sin_visa else None
+
+def ida_y_vuelta(datos, ahora):
+    iv = datos.get("iv") or {}
+    if iv.get("vuelta") != VUELTA:
+        iv = {"vuelta": VUELTA, "regreso": {}, "viajes": {}}
+    datos["iv"] = iv
+    for o in ORIGENES:
+        x = mejor_de(buscar("MAD", VUELTA, destino=o), ahora)
+        if x:
+            iv["regreso"][o] = x
+        time.sleep(2)
+    for f in ELLA + MAYO:
+        for o in ORIGENES:
+            x = mejor_de(buscar(o, f, vuelta=VUELTA), ahora)
+            if x:
+                iv["viajes"].setdefault(f, {})[o] = x
+            time.sleep(2)
+    print("OK ida y vuelta", flush=True)
 
 if __name__ == "__main__":
     main()
