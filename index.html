@@ -1,0 +1,19 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Vuelos a Madrid</title>
+<style>:root{color-scheme:light dark}body{font:15px system-ui,sans-serif;max-width:900px;margin:auto;padding:16px}div{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #8884;white-space:nowrap}</style>
+<h1>Vuelos a Madrid (solo ida, 1 adulto)</h1><p id="estado">Cargando…</p>
+<p>Precios de Google Flights en USD. <b>No incluyen maleta documentada.</b> Referencia vista el 20-dic-2026: Iberia directo SDQ, 26 feb, $624 sin maleta y $695 con maleta.</p>
+<h2>Ella: 26 feb a 1 mar</h2><div><table id="ella"></table></div>
+<h2>Yo: mayo, más barato por día</h2><div><table id="mayo"></table></div>
+<h2>Historial (mejor precio)</h2><div><table id="hist"></table></div>
+<script>
+const $=id=>document.getElementById(id), usd=v=>v==null?'—':'$'+v;
+function tabla(id,cab,filas){const t=$(id);t.textContent='';[cab,...filas].forEach((f,i)=>{const tr=t.insertRow();f.forEach(c=>{const td=document.createElement(i?'td':'th');if(c&&c.url){const a=document.createElement('a');a.href=c.url;a.textContent=c.texto;a.target='_blank';a.rel='noopener';td.append(a)}else td.textContent=c;tr.append(td)})})}
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+$('estado').textContent=`Actualizado: ${d.actualizado} (hora RD). Consultas sin respuesta: ${d.fallos} de ${d.total}.`;
+tabla('ella',['Fecha','Desde','Aerolínea','Sale','Llega','Escalas','Precio','Visto'],d.ella.slice().sort((a,b)=>a.precio-b.precio).map(x=>[x.fecha,x.origen,x.aerolinea,x.sale,x.llega,x.escalas+(x.visa?' (requiere visa)':''),{url:x.enlace,texto:usd(x.precio)},x.visto]));
+const c=x=>x?{url:x.enlace,texto:`${usd(x.precio)} ${x.aerolinea}`}:'—';
+tabla('mayo',['Día','Santo Domingo','Punta Cana'],Object.keys(d.mayo).sort().map(f=>[f,c(d.mayo[f].SDQ),c(d.mayo[f].PUJ)]));
+tabla('hist',['Revisado','Ella','Yo SDQ','Yo PUJ'],d.historial.slice().reverse().map(h=>[h.fecha,usd(h.ella),usd(h.SDQ),usd(h.PUJ)]));
+}).catch(()=>$('estado').textContent='Todavía no hay datos. Espera la primera corrida.');
+</script></html>
