@@ -92,7 +92,7 @@ def main():
     try:
         ida_y_vuelta(datos, ahora)
     except SystemExit as e:
-        print("Ida y vuelta incompleta:", e)
+        print("Regreso incompleto:", e)
     guardar(datos)
 
 def guardar(datos):
@@ -105,20 +105,15 @@ def mejor_de(lista, ahora):
 def ida_y_vuelta(datos, ahora):
     iv = datos.get("iv") or {}
     if iv.get("vuelta") != VUELTA:
-        iv = {"vuelta": VUELTA, "regreso": {}, "viajes": {}}
+        iv = {"vuelta": VUELTA, "regreso": {}}
+    iv.pop("viajes", None)
     datos["iv"] = iv
     for o in ORIGENES:
         x = mejor_de(buscar("MAD", VUELTA, destino=o), ahora)
         if x:
             iv["regreso"][o] = x
         time.sleep(2)
-    for f in ELLA + MAYO:
-        for o in ORIGENES:
-            x = mejor_de(buscar(o, f, vuelta=VUELTA), ahora)
-            if x:
-                iv["viajes"].setdefault(f, {})[o] = x
-            time.sleep(2)
-    print("OK ida y vuelta", flush=True)
+    print("OK regreso", flush=True)
 
 if __name__ == "__main__":
     main()

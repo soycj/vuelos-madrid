@@ -26,11 +26,12 @@ details{margin:40px 4px;color:var(--gris);font-size:13px}.nota{color:var(--gris)
 @media(max-width:600px){th,td{padding:12px}}
 nav strong,a.carta b{color:var(--vino)}#buscar,.chip{background:#7b1e3a}.tabs button.on{color:var(--vino)}
 </style>
-<nav><div><strong>Madrid 2027</strong><button id="todo" hidden>Buscar todo de nuevo (12 min)</button><button id="recargar" class="sec">↻ Refrescar</button></div></nav>
+<nav><div><strong>Madrid 2027</strong><button id="todo" hidden>Buscar todo de nuevo (7 min)</button><button id="recargar" class="sec">↻ Refrescar</button></div></nav>
 <header><h1>Próxima parada,<br><span>Madrid.</span></h1><p>Solo ida · 1 adulto · USD</p><p id="estado">Cargando…</p></header>
 <main>
 <div class="cartas" id="cartas"></div>
-<h2>¿Ida y vuelta o dos idas?</h2><p class="nota">Regreso el 31 de julio al mismo aeropuerto. Precios sin maleta. Las escalas del regreso en ida y vuelta no están confirmadas: revísalas antes de comprar (una por EE. UU. o Canadá exige visa).</p>
+<h2>Ida y vuelta</h2><p class="nota">Cada enlace abre Google Flights con las fechas puestas: ahí ves el precio real de ida y vuelta. Compáralo con «dos idas» (ida más barata sin visa + regreso solo ida). Precios sin maleta.</p>
+<p class="nota">Regreso: <input type="date" id="vuelta" value="2027-07-31"> <span id="regreso"></span></p>
 <p class="nota"><b>Ella</b></p><div class="grupo t"><table id="iv-ella"></table></div><p class="nota"><b>Yo</b></p><div class="grupo t"><table id="iv-yo"></table></div>
 <h2>Buscar un día (solo ida)</h2><div class="barra"><select id="origen"><option value="SDQ">Santo Domingo</option><option value="PUJ">Punta Cana</option></select><input type="date" id="fecha" value="2027-02-26"><button id="buscar">Buscar</button></div>
 <p class="nota" id="aviso"></p><div class="grupo" id="uno"></div>
@@ -63,19 +64,20 @@ const m=MALETA[x.aerolinea];der.append(el('b',usd(x.precio)),el('small',m?`con m
 function carta(titulo,x){const c=x?enlace(x.enlace,null,'carta'):el('div',null,'carta');c.append(el('small',titulo),el('b',x?usd(x.precio):'—'),el('div',x?`${x.aerolinea} · ${dia(x.fecha)} · ${x.origen}`:'Sin datos'));if(x){const m=MALETA[x.aerolinea];c.append(el('span',m?`Con maleta (est.): ${m.desde?'desde ':''}${usd(total(x))}`:'Maleta: no confirmado','est'))}return c}
 const barato=xs=>xs.filter(x=>x&&!x.visa).sort((a,b)=>a.precio-b.precio)[0];
 function pintarElla(){vuelos('ella',datos.ella.filter(x=>!filtro||x.origen===filtro).sort((a,b)=>a.precio-b.precio))}
-function comparar(id,fechas){const iv=datos.iv;if(!iv){tabla(id,['Aún sin datos'],[['Aparecerán después de la próxima búsqueda completa.']]);return}
-const filas=[];fechas.forEach(f=>['SDQ','PUJ'].forEach(o=>{const rt=iv.viajes[f]?.[o],reg=iv.regreso[o];
-const ida=f.startsWith('2027-05')?datos.mayo[f]?.[o]:barato(datos.ella.filter(x=>x.fecha===f&&x.origen===o));
-const dos=ida&&reg?ida.precio+reg.precio:null;if(!rt&&dos==null)return;
-const conviene=rt&&dos!=null?(rt.precio<dos?`Ida y vuelta (−${usd(dos-rt.precio)})`:rt.precio>dos?`Dos idas (−${usd(rt.precio-dos)})`:'Igual'):'—';
-filas.push([dia(f),o,rt?enlace(rt.enlace,`${usd(rt.precio)} · ${rt.aerolinea}`):'—',usd(dos),conviene])}));
-tabla(id,['Salida','Desde','Ida y vuelta','Dos idas','Conviene'],filas)}
+function comparar(id,fechas){const v=$('vuelta').value,iv=datos.iv;
+tabla(id,['Salida','Santo Domingo','Punta Cana'],fechas.map(f=>[dia(f),...['SDQ','PUJ'].map(o=>{
+const s=el('span');s.append(enlace(`https://www.google.com/travel/flights?q=flights%20from%20${o}%20to%20MAD%20on%20${f}%20through%20${v}%20for%201%20adult&curr=USD&hl=es`,'Ver ida y vuelta ↗'));
+const ida=f.startsWith('2027-05')?datos.mayo[f]?.[o]:barato(datos.ella.filter(x=>x.fecha===f&&x.origen===o)),reg=iv&&iv.vuelta===v?iv.regreso[o]:null;
+if(ida&&reg)s.append(el('span',`dos idas ${usd(ida.precio+reg.precio)}`,'est'));return s})]))}
+function pintarIV(){const v=$('vuelta').value;if(!v)return;const iv=datos.iv,r=iv&&iv.vuelta===v?iv.regreso:{};
+$('regreso').textContent=['SDQ','PUJ'].filter(o=>r[o]).map(o=>`Solo ida MAD → ${o}: ${usd(r[o].precio)} (${r[o].aerolinea})`).join(' · ');
+comparar('iv-ella',['2027-02-26','2027-02-27','2027-02-28','2027-03-01']);comparar('iv-yo',Object.keys(datos.mayo).sort())}
 async function cargar(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;datos=await r.json()}catch{$('estado').textContent='No se pudieron cargar los datos.';return}
 $('estado').textContent=`Actualizado: ${datos.actualizado} (hora RD)`;
 const may=o=>barato(Object.values(datos.mayo).map(d=>d[o]));
 $('cartas').replaceChildren(carta('Ella · mejor sin visa',barato(datos.ella)),carta('Ella · mejor con maleta y carry-on (est.)',datos.ella.filter(x=>!x.visa&&MALETA[x.aerolinea]&&!MALETA[x.aerolinea].desde).sort((a,b)=>total(a)-total(b))[0]),carta('Yo desde Santo Domingo',may('SDQ')),carta('Yo desde Punta Cana',may('PUJ')));
 pintarElla();
-comparar('iv-ella',['2027-02-26','2027-02-27','2027-02-28','2027-03-01']);comparar('iv-yo',Object.keys(datos.mayo).sort());
+pintarIV();
 const c=x=>{if(!x)return '—';const s=el('span');s.append(enlace(x.enlace,`${usd(x.precio)} · ${x.aerolinea}`),el('span',MALETA[x.aerolinea]?`con maleta ${MALETA[x.aerolinea].desde?'desde ':'≈ '}${usd(total(x))}`:'maleta no confirmada','est'));return s};
 tabla('mayo',['Día','Santo Domingo','Punta Cana'],Object.keys(datos.mayo).sort().map(f=>[dia(f),c(datos.mayo[f].SDQ),c(datos.mayo[f].PUJ)]));
 tabla('hist',['Revisado','Ella','Yo SDQ','Yo PUJ'],datos.historial.slice().reverse().map(h=>[h.fecha,usd(h.ella),usd(h.SDQ),usd(h.PUJ)]))}
@@ -90,8 +92,9 @@ if(guardados.length)vuelos('uno',guardados)}
 $('buscar').onclick=buscar;
 $('filtro').onclick=e=>{if(!e.target.dataset||e.target.dataset.o===undefined||!datos)return;filtro=e.target.dataset.o;[...$('filtro').children].forEach(b=>b.classList.toggle('on',b===e.target));pintarElla()};
 $('recargar').onclick=async()=>{const b=$('recargar');b.disabled=true;b.textContent='Cargando…';await cargar();b.textContent='↻ Refrescar';b.disabled=false};
-async function seguir(){const e=await(await fetch('api/estado')).json();$('todo').disabled=e.corriendo;$('todo').textContent=e.corriendo?'Buscando… (varios minutos)':'Buscar todo de nuevo (12 min)';
+async function seguir(){const e=await(await fetch('api/estado')).json();$('todo').disabled=e.corriendo;$('todo').textContent=e.corriendo?'Buscando… (varios minutos)':'Buscar todo de nuevo (7 min)';
 if(e.corriendo)setTimeout(seguir,5000);else if(e.mensaje){await cargar();$('estado').textContent+=' · '+e.mensaje}}
 $('todo').onclick=async()=>{await fetch('api/actualizar',{method:'POST',headers:{'X-Vuelos':'1'}});seguir()};
 (async()=>{await cargar();try{const r=await fetch('api/estado');local=r.ok&&(await r.json()).local}catch{}if(local){$('todo').hidden=false;seguir()}})();
+$('vuelta').onchange=()=>datos&&pintarIV();
 </script></html>
