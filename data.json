@@ -4,25 +4,25 @@
    "fecha": "2027-02-26",
    "origen": "SDQ",
    "aerolinea": "Iberia",
-   "sale": "15:25",
-   "llega": "04:55",
-   "escalas": "Directo",
-   "visa": false,
-   "precio": 650,
-   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
-  },
-  {
-   "fecha": "2027-02-26",
-   "origen": "SDQ",
-   "aerolinea": "Iberia",
    "sale": "18:00",
    "llega": "07:15",
    "escalas": "Directo",
    "visa": false,
    "precio": 650,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
+  },
+  {
+   "fecha": "2027-02-26",
+   "origen": "SDQ",
+   "aerolinea": "Iberia",
+   "sale": "15:25",
+   "llega": "04:55",
+   "escalas": "Directo",
+   "visa": false,
+   "precio": 669,
+   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-26",
@@ -34,7 +34,7 @@
    "visa": false,
    "precio": 670,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-26",
@@ -46,7 +46,7 @@
    "visa": false,
    "precio": 677,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-27",
@@ -58,7 +58,7 @@
    "visa": false,
    "precio": 670,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-27%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-27",
@@ -70,7 +70,7 @@
    "visa": false,
    "precio": 677,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-27%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-27",
@@ -82,7 +82,7 @@
    "visa": false,
    "precio": 710,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-27%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-27",
@@ -94,7 +94,7 @@
    "visa": false,
    "precio": 794,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-27%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-28",
@@ -106,7 +106,7 @@
    "visa": false,
    "precio": 611,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-28",
@@ -118,7 +118,7 @@
    "visa": false,
    "precio": 687,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-28",
@@ -130,7 +130,7 @@
    "visa": false,
    "precio": 710,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-28",
@@ -142,7 +142,31 @@
    "visa": false,
    "precio": 782,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
+  },
+  {
+   "fecha": "2027-03-01",
+   "origen": "SDQ",
+   "aerolinea": "Avianca",
+   "sale": "12:45",
+   "llega": "23:25",
+   "escalas": "BOG",
+   "visa": false,
+   "precio": 606,
+   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
+   "visto": "2026-12-27 08:55"
+  },
+  {
+   "fecha": "2027-03-01",
+   "origen": "SDQ",
+   "aerolinea": "Avianca",
+   "sale": "12:45",
+   "llega": "13:25",
+   "escalas": "BOG",
+   "visa": false,
+   "precio": 611,
+   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-03-01",
@@ -154,7 +178,7 @@
    "visa": false,
    "precio": 627,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-03-01",
@@ -166,19 +190,7 @@
    "visa": false,
    "precio": 650,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
-  },
-  {
-   "fecha": "2027-03-01",
-   "origen": "SDQ",
-   "aerolinea": "American, Iberia",
-   "sale": "19:22",
-   "llega": "13:10",
-   "escalas": "MIA",
-   "visa": true,
-   "precio": 1765,
-   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-26",
@@ -190,7 +202,19 @@
    "visa": true,
    "precio": 676,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
+  },
+  {
+   "fecha": "2027-02-26",
+   "origen": "PUJ",
+   "aerolinea": "Delta, KLM",
+   "sale": "17:50",
+   "llega": "16:05",
+   "escalas": "JFK, AMS",
+   "visa": true,
+   "precio": 816,
+   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-26",
@@ -202,19 +226,19 @@
    "visa": true,
    "precio": 1555,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-26",
    "origen": "PUJ",
-   "aerolinea": "Avianca",
-   "sale": "18:40",
-   "llega": "13:25",
-   "escalas": "BOG",
-   "visa": false,
-   "precio": 2191,
+   "aerolinea": "United",
+   "sale": "12:56",
+   "llega": "07:45",
+   "escalas": "IAD",
+   "visa": true,
+   "precio": 2163,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-26%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-27",
@@ -226,7 +250,7 @@
    "visa": true,
    "precio": 676,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-27%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-27",
@@ -238,7 +262,7 @@
    "visa": false,
    "precio": 1147,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-27%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-27",
@@ -248,21 +272,21 @@
    "llega": "21:45",
    "escalas": "FRA",
    "visa": false,
-   "precio": 1714,
+   "precio": 1682,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-27%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
-   "fecha": "2027-02-27",
+   "fecha": "2027-02-28",
    "origen": "PUJ",
-   "aerolinea": "Condor, Lufthansa",
-   "sale": "21:40",
-   "llega": "20:15",
-   "escalas": "FRA",
-   "visa": false,
-   "precio": 1875,
-   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-27%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "aerolinea": "United",
+   "sale": "17:10",
+   "llega": "07:45",
+   "escalas": "IAD",
+   "visa": true,
+   "precio": 801,
+   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-28",
@@ -274,79 +298,55 @@
    "visa": true,
    "precio": 816,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-28",
    "origen": "PUJ",
-   "aerolinea": "Discover Airlines, Lufthansa",
-   "sale": "19:35",
-   "llega": "16:20",
-   "escalas": "MUC, FRA",
-   "visa": false,
-   "precio": 1002,
+   "aerolinea": "Air Canada",
+   "sale": "19:45",
+   "llega": "08:00",
+   "escalas": "YUL",
+   "visa": true,
+   "precio": 838,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-02-28",
+   "origen": "PUJ",
+   "aerolinea": "United, Tap Air Portugal",
+   "sale": "17:10",
+   "llega": "14:05",
+   "escalas": "IAD, LIS",
+   "visa": true,
+   "precio": 952,
+   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
+   "visto": "2026-12-27 08:55"
+  },
+  {
+   "fecha": "2027-03-01",
+   "origen": "PUJ",
+   "aerolinea": "United",
+   "sale": "19:30",
+   "llega": "09:30",
+   "escalas": "EWR",
+   "visa": true,
+   "precio": 676,
+   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
+   "visto": "2026-12-27 08:55"
+  },
+  {
+   "fecha": "2027-03-01",
    "origen": "PUJ",
    "aerolinea": "United",
    "sale": "12:56",
    "llega": "07:45",
    "escalas": "IAD",
    "visa": true,
-   "precio": 1125,
-   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
-  },
-  {
-   "fecha": "2027-02-28",
-   "origen": "PUJ",
-   "aerolinea": "Avianca",
-   "sale": "18:05",
-   "llega": "13:25",
-   "escalas": "BOG",
-   "visa": false,
-   "precio": 1208,
-   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-02-28%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
-  },
-  {
-   "fecha": "2027-03-01",
-   "origen": "PUJ",
-   "aerolinea": "Iberojet",
-   "sale": "19:45",
-   "llega": "08:50",
-   "escalas": "Directo",
-   "visa": false,
-   "precio": 512,
+   "precio": 931,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
-  },
-  {
-   "fecha": "2027-03-01",
-   "origen": "PUJ",
-   "aerolinea": "Air Europa",
-   "sale": "22:25",
-   "llega": "11:25",
-   "escalas": "Directo",
-   "visa": false,
-   "precio": 620,
-   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
-  },
-  {
-   "fecha": "2027-03-01",
-   "origen": "PUJ",
-   "aerolinea": "Avianca",
-   "sale": "12:45",
-   "llega": "08:10",
-   "escalas": "BOG",
-   "visa": false,
-   "precio": 631,
-   "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   },
   {
    "fecha": "2027-03-01",
@@ -358,7 +358,7 @@
    "visa": true,
    "precio": 1555,
    "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-03-01%20for%201%20adult&curr=USD&hl=es",
-   "visto": "2026-12-26 08:17"
+   "visto": "2026-12-27 08:55"
   }
  ],
  "mayo": {
@@ -373,7 +373,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-01%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-01",
@@ -385,7 +385,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-01%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-02": {
@@ -397,21 +397,21 @@
     "llega": "09:05",
     "escalas": "BOG",
     "visa": false,
-    "precio": 577,
+    "precio": 544,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-02%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-02",
     "origen": "PUJ",
-    "aerolinea": "Avianca",
-    "sale": "12:50",
-    "llega": "09:05",
-    "escalas": "BOG",
+    "aerolinea": "Edelweiss Air, SWISS",
+    "sale": "19:35",
+    "llega": "18:40",
+    "escalas": "ZRH",
     "visa": false,
-    "precio": 1086,
+    "precio": 953,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-02%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-03": {
@@ -425,7 +425,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-03%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-03",
@@ -437,7 +437,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-03%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-04": {
@@ -451,7 +451,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-04%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-04",
@@ -463,21 +463,21 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-04%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-05": {
    "SDQ": {
     "fecha": "2027-05-05",
     "origen": "SDQ",
-    "aerolinea": "Avianca",
-    "sale": "12:45",
-    "llega": "09:05",
-    "escalas": "BOG",
+    "aerolinea": "Condor, Air Europa",
+    "sale": "21:40",
+    "llega": "21:45",
+    "escalas": "FRA",
     "visa": false,
-    "precio": 611,
+    "precio": 1553,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-05%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-05",
@@ -489,7 +489,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-05%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-06": {
@@ -503,19 +503,19 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-06%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-06",
     "origen": "PUJ",
-    "aerolinea": "Aeromexico",
-    "sale": "16:36",
-    "llega": "04:45",
-    "escalas": "MEX, MTY",
+    "aerolinea": "Avianca",
+    "sale": "18:35",
+    "llega": "14:05",
+    "escalas": "BOG",
     "visa": false,
-    "precio": 893,
+    "precio": 1332,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-06%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-07": {
@@ -529,7 +529,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-07%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-07",
@@ -541,7 +541,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-07%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-08": {
@@ -555,7 +555,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-08%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-08",
@@ -581,7 +581,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-09%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-09",
@@ -607,19 +607,19 @@
     "visa": false,
     "precio": 796,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-10%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-10",
     "origen": "PUJ",
-    "aerolinea": "Iberojet",
-    "sale": "21:15",
-    "llega": "11:35",
-    "escalas": "Directo",
+    "aerolinea": "Avianca",
+    "sale": "18:35",
+    "llega": "14:05",
+    "escalas": "BOG",
     "visa": false,
-    "precio": 512,
+    "precio": 1527,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-10%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-11": {
@@ -627,13 +627,13 @@
     "fecha": "2027-05-11",
     "origen": "SDQ",
     "aerolinea": "Avianca",
-    "sale": "18:50",
-    "llega": "14:05",
+    "sale": "12:45",
+    "llega": "09:05",
     "escalas": "BOG",
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-11%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-21 08:25"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-11",
@@ -645,7 +645,7 @@
     "visa": false,
     "precio": 1086,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-11%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-12": {
@@ -659,7 +659,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-12%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-12",
@@ -671,7 +671,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-12%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-13": {
@@ -685,7 +685,7 @@
     "visa": false,
     "precio": 444,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-13%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-13",
@@ -697,7 +697,7 @@
     "visa": false,
     "precio": 856,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-13%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-14": {
@@ -711,7 +711,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-14%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-14",
@@ -723,7 +723,7 @@
     "visa": false,
     "precio": 1527,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-14%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-15": {
@@ -737,7 +737,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-15%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-15",
@@ -749,7 +749,7 @@
     "visa": false,
     "precio": 879,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-15%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-16": {
@@ -763,7 +763,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-16%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-16",
@@ -775,7 +775,7 @@
     "visa": false,
     "precio": 953,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-16%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-17": {
@@ -801,7 +801,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-17%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-18": {
@@ -813,9 +813,9 @@
     "llega": "09:05",
     "escalas": "BOG",
     "visa": false,
-    "precio": 544,
+    "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-18%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-21 08:25"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-18",
@@ -827,21 +827,21 @@
     "visa": false,
     "precio": 1527,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-18%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-19": {
    "SDQ": {
     "fecha": "2027-05-19",
     "origen": "SDQ",
-    "aerolinea": "Avianca",
-    "sale": "18:50",
-    "llega": "14:05",
-    "escalas": "BOG",
+    "aerolinea": "Condor, Air Europa",
+    "sale": "21:40",
+    "llega": "21:45",
+    "escalas": "FRA",
     "visa": false,
-    "precio": 1314,
+    "precio": 1543,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-19%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-19",
@@ -853,7 +853,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-19%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-20": {
@@ -867,19 +867,19 @@
     "visa": false,
     "precio": 444,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-20%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-20",
     "origen": "PUJ",
     "aerolinea": "Avianca",
-    "sale": "18:35",
-    "llega": "09:05",
+    "sale": "12:50",
+    "llega": "14:05",
     "escalas": "BOG",
     "visa": false,
-    "precio": 856,
+    "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-20%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-21": {
@@ -893,7 +893,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-21%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-21",
@@ -905,7 +905,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-21%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-22": {
@@ -919,7 +919,7 @@
     "visa": false,
     "precio": 606,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-22%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-22",
@@ -931,7 +931,7 @@
     "visa": false,
     "precio": 1086,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-22%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-23": {
@@ -945,7 +945,7 @@
     "visa": false,
     "precio": 511,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-23%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-23",
@@ -957,7 +957,7 @@
     "visa": false,
     "precio": 855,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-23%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-21 08:25"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-24": {
@@ -983,7 +983,7 @@
     "visa": false,
     "precio": 1086,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-24%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-25": {
@@ -997,7 +997,7 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-25%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-25",
@@ -1009,21 +1009,21 @@
     "visa": false,
     "precio": 1527,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-25%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-26": {
    "SDQ": {
     "fecha": "2027-05-26",
     "origen": "SDQ",
-    "aerolinea": "Avianca",
-    "sale": "18:50",
-    "llega": "14:05",
-    "escalas": "BOG",
+    "aerolinea": "Condor, Air Europa",
+    "sale": "21:40",
+    "llega": "21:45",
+    "escalas": "FRA",
     "visa": false,
-    "precio": 683,
+    "precio": 1543,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-26%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-26",
@@ -1035,7 +1035,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-26%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-27": {
@@ -1049,19 +1049,19 @@
     "visa": false,
     "precio": 495,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-27%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-27",
     "origen": "PUJ",
-    "aerolinea": "Avianca",
-    "sale": "12:50",
-    "llega": "00:20",
-    "escalas": "BOG",
+    "aerolinea": "Aeromexico",
+    "sale": "16:36",
+    "llega": "04:45",
+    "escalas": "MEX, MTY",
     "visa": false,
-    "precio": 856,
+    "precio": 855,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-27%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-28": {
@@ -1075,7 +1075,7 @@
     "visa": false,
     "precio": 620,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-28%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-28",
@@ -1101,19 +1101,19 @@
     "visa": false,
     "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-29%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-29",
     "origen": "PUJ",
-    "aerolinea": "Avianca",
-    "sale": "18:35",
-    "llega": "09:05",
-    "escalas": "BOG",
+    "aerolinea": "Aeromexico",
+    "sale": "16:36",
+    "llega": "16:30",
+    "escalas": "MEX",
     "visa": false,
-    "precio": 856,
+    "precio": 855,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-29%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-30": {
@@ -1125,9 +1125,9 @@
     "llega": "09:05",
     "escalas": "BOG",
     "visa": false,
-    "precio": 544,
+    "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-30%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-30",
@@ -1137,9 +1137,9 @@
     "llega": "15:20",
     "escalas": "MDE",
     "visa": false,
-    "precio": 780,
+    "precio": 879,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-30%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   },
   "2027-05-31": {
@@ -1148,12 +1148,12 @@
     "origen": "SDQ",
     "aerolinea": "Avianca",
     "sale": "12:45",
-    "llega": "14:05",
+    "llega": "09:05",
     "escalas": "BOG",
     "visa": false,
-    "precio": 577,
+    "precio": 611,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20SDQ%20to%20MAD%20on%202027-05-31%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-05-31",
@@ -1165,7 +1165,7 @@
     "visa": false,
     "precio": 780,
     "enlace": "https://www.google.com/travel/flights?q=one%20way%20flights%20from%20PUJ%20to%20MAD%20on%202027-05-31%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   }
  },
@@ -1193,10 +1193,16 @@
    "ella": 512,
    "SDQ": 444,
    "PUJ": 512
+  },
+  {
+   "fecha": "2026-12-27 08:55",
+   "ella": 606,
+   "SDQ": 444,
+   "PUJ": 780
   }
  ],
- "actualizado": "2026-12-26 08:17",
- "fallos": 4,
+ "actualizado": "2026-12-27 08:55",
+ "fallos": 5,
  "total": 70,
  "iv": {
   "vuelta": "2027-07-31",
@@ -1211,19 +1217,19 @@
     "visa": false,
     "precio": 1278,
     "enlace": "https://www.google.com/travel/flights?q=flights%20from%20MAD%20to%20SDQ%20on%202027-07-31%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    },
    "PUJ": {
     "fecha": "2027-07-31",
     "origen": "MAD",
     "aerolinea": "Avianca",
-    "sale": "08:10",
-    "llega": "16:45",
+    "sale": "02:20",
+    "llega": "11:25",
     "escalas": "BOG",
     "visa": false,
     "precio": 1075,
     "enlace": "https://www.google.com/travel/flights?q=flights%20from%20MAD%20to%20PUJ%20on%202027-07-31%20for%201%20adult&curr=USD&hl=es",
-    "visto": "2026-12-26 08:17"
+    "visto": "2026-12-27 08:55"
    }
   }
  }
